@@ -1,4 +1,4 @@
 interface:
   display_name: "压力阵列回弹优化"
-  short_description: "实现逐点基线跟随、松手归零、快速恢复和再次按压检测，并用快照回放验证"
-  default_prompt: "请用 $pressure-rebound 检查压力阵列的松手残留，实现逐点回弹优化并验证恢复期间的再次按压。"
+  short_description: "验证逐点回弹、联动松手、快速恢复延长与快慢重按，区分邻点残留和持续压力"
+  default_prompt: "请用 $pressure-rebound 检查压力阵列的松手残留，并用快照验证联动松手、恢复延长与再次按压。"
